@@ -14,9 +14,8 @@ cask "peek" do
 
   # Peek isn't notarized, so macOS would refuse to open it the first time;
   # clearing the quarantine flag lets it open like a locally built app.
-  postflight do
-    system_command "/usr/bin/xattr",
-                   args: ["-dr", "com.apple.quarantine", "#{appdir}/Peek.app"]
+  postflight_steps do
+    run "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "{{appdir}}/Peek.app"]
   end
 
   uninstall quit: "app.peek.dock"
