@@ -1,6 +1,6 @@
 cask "lumen" do
-  version "0.2.1"
-  sha256 "262b7181b4a4765e5aeda9edc4241ff8e23dd950a1a28aa48c259854af85856f"
+  version "0.2.2"
+  sha256 "b54328f15f7d167c44fe6b38953b35ab9ec4143c8396d0c606baea8af562d11c"
 
   url "https://github.com/chris-reusch/lumen/releases/download/v#{version}/Lumen-#{version}.zip"
   name "Lumen"
