@@ -1,6 +1,6 @@
 cask "peek" do
-  version "0.1.4"
-  sha256 "3676dc30d9769b4b01cb2045005c76275292a66090375f8c5f7614a1cd173a7a"
+  version "0.1.5"
+  sha256 "c68d13238358f27b222c5a114905cad19647e39569adfedfe20b038f3af82e00"
 
   url "https://github.com/chris-reusch/peek/releases/download/v#{version}/Peek-#{version}.zip"
   name "Peek"
